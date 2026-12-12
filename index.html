@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EspZero — Smart Home Controller by Nafij Rahaman</title>
+  <meta name="description" content="EspZero is a reliable, hardware-first ESP8266 smart home controller with physical wall-switch support, offline local portal, and Android companion app. Download firmware and app.">
+  <meta name="theme-color" content="#0F172A">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Ambient Mesh Background -->
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="bg-grid"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="EspZero Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">EspZero</span>
+          <span class="brand-tag">v1.0</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="nav-menu" aria-label="Primary navigation">
+        <a href="#downloads">Downloads</a>
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#about">About &amp; Author</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#downloads" class="btn btn-sm btn-accent">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          <span>Get EspZero</span>
+        </a>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Toggle navigation menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="#downloads" class="drawer-link">Downloads</a>
+        <a href="#features" class="drawer-link">Features</a>
+        <a href="#how-it-works" class="drawer-link">How It Works</a>
+        <a href="#about" class="drawer-link">About &amp; Author</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Production Release v1.0 &middot; ESP8266 Smart Home</span>
+          </div>
+
+          <h1 class="hero-title">
+            Smart Home Control That <span class="text-gradient">Never Stops Working.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            <strong>EspZero</strong> turns standard 4-channel room appliances into an instant, resilient smart-home system. Physical wall switches, an offline local Wi-Fi portal, and the Android companion app stay effortlessly in sync—even when the internet goes down.
+          </p>
+
+          <!-- Primary Instant Download Buttons -->
+          <div class="hero-cta-group" aria-label="Quick downloads">
+            <a
+              href="esp8266_smart_home.ino.bin"
+              download="esp8266_smart_home.ino.bin"
+              class="btn btn-lg btn-accent download-trigger"
+              data-file-label="Firmware Binary (esp8266_smart_home.ino.bin)"
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="4" y="4" width="16" height="16" rx="2"/>
+                <rect x="9" y="9" width="6" height="6"/>
+                <path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/>
+                <path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/>
+              </svg>
+              <span class="btn-stack">
+                <span class="btn-main-text">Download Firmware (.bin)</span>
+                <span class="btn-sub-text">Flash File &middot; 650 KB &middot; v1.0</span>
+              </span>
+            </a>
+
+            <a
+              href="EspZero-latest.apk"
+              download="EspZero-latest.apk"
+              class="btn btn-lg btn-glass download-trigger"
+              data-file-label="Android Companion App (EspZero-latest.apk)"
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
+                <line x1="12" y1="18" x2="12.01" y2="18"/>
+              </svg>
+              <span class="btn-stack">
+                <span class="btn-main-text">Download Android App (.apk)</span>
+                <span class="btn-sub-text">Mobile App &middot; 189 KB &middot; Latest</span>
+              </span>
+            </a>
+          </div>
+
+          <!-- Trust / Spec Indicators -->
+          <dl class="hero-metrics">
+            <div class="metric-item">
+              <dt>Relay Channels</dt>
+              <dd>4 Independent</dd>
+            </div>
+            <div class="metric-item">
+              <dt>Control Priority</dt>
+              <dd>Hardware-First</dd>
+            </div>
+            <div class="metric-item">
+              <dt>Offline Access</dt>
+              <dd>Built-In Local AP</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Interactive Controller UI Preview -->
+        <div class="hero-visual">
+          <div class="glass-card preview-shell" aria-label="Interactive EspZero control preview">
+            <div class="preview-header">
+              <div class="preview-title-group">
+                <span class="preview-badge">Interactive UI Preview</span>
+                <h2>Bedroom Hub</h2>
+              </div>
+              <span class="preview-pill">
+                <span class="pulse-dot" aria-hidden="true"></span>
+                <span>Local + Cloud Ready</span>
+              </span>
+            </div>
+
+            <div class="preview-switches" role="group" aria-label="Demo appliance switches">
+              <button type="button" class="demo-tile is-on" data-demo-tile aria-pressed="true">
+                <span class="tile-top">
+                  <span class="tile-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/>
+                      <path d="M9 18h6"/><path d="M10 22h4"/>
+                    </svg>
+                  </span>
+                  <span class="tile-state-label">ON</span>
+                </span>
+                <span class="tile-name">Main Light</span>
+                <span class="tile-meta">Channel 1 &middot; Wall Switch Synced</span>
+              </button>
+
+              <button type="button" class="demo-tile" data-demo-tile aria-pressed="false">
+                <span class="tile-top">
+                  <span class="tile-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M10.827 16.379a6.082 6.082 0 0 1-8.618-7.002l5.412 1.45a6.082 6.082 0 0 1 7.002-8.618l-1.45 5.412a6.082 6.082 0 0 1 8.618 7.002l-5.412-1.45a6.082 6.082 0 0 1-7.002 8.618l1.45-5.412Z"/>
+                      <path d="M12 12v.01"/>
+                    </svg>
+                  </span>
+                  <span class="tile-state-label">OFF</span>
+                </span>
+                <span class="tile-name">Ceiling Fan</span>
+                <span class="tile-meta">Channel 2 &middot; Auto Timer Ready</span>
+              </button>
+
+              <button type="button" class="demo-tile is-on" data-demo-tile aria-pressed="true">
+                <span class="tile-top">
+                  <span class="tile-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M8 2h8l4 10H4L8 2Z"/>
+                      <path d="M12 12v6"/>
+                      <path d="M8 22v-2c0-1.1.9-2 2-2h4a2 2 0 0 1 2 2v2H8Z"/>
+                    </svg>
+                  </span>
+                  <span class="tile-state-label">ON</span>
+                </span>
+                <span class="tile-name">Desk Lamp</span>
+                <span class="tile-meta">Channel 3 &middot; Latching / Push</span>
+              </button>
+
+              <button type="button" class="demo-tile" data-demo-tile aria-pressed="false">
+                <span class="tile-top">
+                  <span class="tile-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 2v6"/><path d="M5 10h14"/><path d="M7 10v4a5 5 0 0 0 10 0v-4"/><path d="M12 19v3"/>
+                    </svg>
+                  </span>
+                  <span class="tile-state-label">OFF</span>
+                </span>
+                <span class="tile-name">Smart Socket</span>
+                <span class="tile-meta">Channel 4 &middot; Power-Loss Safe</span>
+              </button>
+            </div>
+
+            <div class="preview-footer">
+              <span class="preview-hint">Tap any tile to test the responsive switch interaction</span>
+              <span class="preview-count" id="demo-active-count">2 / 4 Active</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download Center Section -->
+    <section class="section" id="downloads">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Instant Downloads</span>
+          <h2 class="section-title">Everything You Need to Flash &amp; Control</h2>
+          <p class="section-desc">
+            Two ready-to-use release packages—tap either button to download immediately. No registration or extra steps required.
+          </p>
+        </div>
+
+        <div class="download-grid">
+          <!-- Card 1: Firmware .bin -->
+          <article class="glass-card download-card download-card-primary">
+            <div class="card-badge-row">
+              <span class="chip chip-emerald">Step 1 &middot; Flash File</span>
+              <span class="mono-meta">v1.0 &middot; 650 KB</span>
+            </div>
+
+            <div class="download-card-head">
+              <div class="icon-box icon-box-emerald" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="2"/>
+                  <rect x="9" y="9" width="6" height="6"/>
+                  <path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/>
+                  <path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/>
+                </svg>
+              </div>
+              <div>
+                <h3>EspZero Firmware Image</h3>
+                <p class="file-name mono-meta">esp8266_smart_home.ino.bin</p>
+              </div>
+            </div>
+
+            <p class="card-body-text">
+              Pre-compiled production firmware image ready to flash directly onto your ESP8266 (NodeMCU V3 / ESP-12F, 4MB Flash) controller board.
+            </p>
+
+            <ul class="check-list">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>4-channel relay control with safe boot &amp; state memory</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Built-in local setup Wi-Fi portal &amp; nearby Wi-Fi scanner</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Saved router profiles with automatic rollback protection</span>
+              </li>
+            </ul>
+
+            <a
+              href="esp8266_smart_home.ino.bin"
+              download="esp8266_smart_home.ino.bin"
+              class="btn btn-full btn-accent download-trigger"
+              data-file-label="Firmware Binary (esp8266_smart_home.ino.bin)"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              <span>Tap to Download Firmware (.bin)</span>
+            </a>
+          </article>
+
+          <!-- Card 2: Android App .apk -->
+          <article class="glass-card download-card download-card-secondary">
+            <div class="card-badge-row">
+              <span class="chip chip-sky">Step 2 &middot; Mobile App</span>
+              <span class="mono-meta">Android &middot; 189 KB</span>
+            </div>
+
+            <div class="download-card-head">
+              <div class="icon-box icon-box-sky" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
+                  <line x1="12" y1="18" x2="12.01" y2="18"/>
+                </svg>
+              </div>
+              <div>
+                <h3>EspZero Android App</h3>
+                <p class="file-name mono-meta">EspZero-latest.apk</p>
+              </div>
+            </div>
+
+            <p class="card-body-text">
+              Lightweight Android companion application designed for fast, everyday control of your EspZero rooms, timers, switch modes, and device status.
+            </p>
+
+            <ul class="check-list">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Instant tap-to-toggle control for all 4 appliances</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Live device status, room names, and countdown timers</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Configure wall-switch modes &amp; Wi-Fi settings effortlessly</span>
+              </li>
+            </ul>
+
+            <a
+              href="EspZero-latest.apk"
+              download="EspZero-latest.apk"
+              class="btn btn-full btn-sky download-trigger"
+              data-file-label="Android Companion App (EspZero-latest.apk)"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              <span>Tap to Download App (.apk)</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Core Capabilities</span>
+          <h2 class="section-title">Engineered for Real-World Home Reliability</h2>
+          <p class="section-desc">
+            Every layer of EspZero is built around a simple rule: your physical wall switches and local home access always take priority.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="glass-card feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18.36 6.64a9 9 0 1 1-12.73 0"/>
+                <line x1="12" y1="2" x2="12" y2="12"/>
+              </svg>
+            </div>
+            <h3>Universal Wall-Switch Engine</h3>
+            <p>Supports both momentary pushbuttons and classic latching rocker switches independently per channel, with automatic detection or manual selection.</p>
+          </article>
+
+          <article class="glass-card feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12.55a11 11 0 0 1 14.08 0"/>
+                <path d="M1.42 9a16 16 0 0 1 21.16 0"/>
+                <path d="M8.53 16.11a6 6 0 0 1 6.95 0"/>
+                <line x1="12" y1="20" x2="12.01" y2="20"/>
+              </svg>
+            </div>
+            <h3>Always-On Offline Portal</h3>
+            <p>A dedicated local Wi-Fi access point stays available for direct room control, Wi-Fi scanning, and configuration even when your router or internet is offline.</p>
+          </article>
+
+          <article class="glass-card feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <polyline points="9 12 11 14 15 10"/>
+              </svg>
+            </div>
+            <h3>Safe Router Switching</h3>
+            <p>Store multiple Wi-Fi router profiles. If a new router connection fails, EspZero automatically rolls back to your previous working network so you never lose access.</p>
+          </article>
+
+          <article class="glass-card feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+            </div>
+            <h3>Smart Countdown Timers</h3>
+            <p>Set automatic turn-on or turn-off timers per appliance. Timers run directly on the controller so schedules finish reliably without needing your phone nearby.</p>
+          </article>
+
+          <article class="glass-card feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/>
+              </svg>
+            </div>
+            <h3>Seamless Cloud Sync</h3>
+            <p>Changes made via wall switches, the local portal, or the Android app stay synchronized in real time so your dashboard always reflects actual hardware state.</p>
+          </article>
+
+          <article class="glass-card feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/>
+              </svg>
+            </div>
+            <h3>Power-Loss State Recovery</h3>
+            <p>Appliance states, custom room names, switch types, and network settings are safely stored in onboard memory and restored cleanly after any power outage.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="section" id="how-it-works">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">How It Works</span>
+          <h2 class="section-title">From Download to Smart Room in 3 Steps</h2>
+          <p class="section-desc">
+            A straightforward setup workflow designed for fast flashing, effortless Wi-Fi pairing, and zero-hassle daily use.
+          </p>
+        </div>
+
+        <ol class="steps-grid">
+          <li class="glass-card step-card">
+            <span class="step-num mono-meta">01</span>
+            <h3>Flash the Firmware</h3>
+            <p>Download <strong>esp8266_smart_home.ino.bin</strong> and flash it to your ESP8266 controller over USB using any standard ESP8266 flasher utility (4MB Flash, 80 MHz).</p>
+          </li>
+
+          <li class="glass-card step-card">
+            <span class="step-num mono-meta">02</span>
+            <h3>Pair Wi-Fi &amp; Install App</h3>
+            <p>Power on the controller, join its built-in Setup Wi-Fi hotspot to pick your 2.4 GHz home router, and install <strong>EspZero-latest.apk</strong> on your Android phone.</p>
+          </li>
+
+          <li class="glass-card step-card">
+            <span class="step-num mono-meta">03</span>
+            <h3>Control Anywhere, Anytime</h3>
+            <p>Use your existing wall switches for instant manual control, the local portal for offline management, or the EspZero app to control lights and timers from anywhere.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- About Project & Author Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <article class="glass-card about-card">
+            <span class="section-kicker">About the Project</span>
+            <h2>Built to Be Dependable Every Day</h2>
+            <p>
+              <strong>EspZero</strong> was created to solve the most common frustrations of DIY smart-home controllers: sluggish response, broken wall switches, lost Wi-Fi access after router changes, and cloud outages leaving lights unusable.
+            </p>
+            <p>
+              By prioritizing local hardware control first, keeping an always-available local configuration portal, and syncing cleanly with the companion Android app, EspZero delivers a smooth, appliance-grade smart-home experience on compact ESP8266 hardware.
+            </p>
+            <div class="spec-pills">
+              <span class="spec-pill">ESP8266EX / NodeMCU V3</span>
+              <span class="spec-pill">4-Channel Relays</span>
+              <span class="spec-pill">2.4 GHz Wi-Fi (AP + STA)</span>
+              <span class="spec-pill">Android Companion App</span>
+            </div>
+          </article>
+
+          <aside class="glass-card author-card" aria-label="Author Information">
+            <span class="section-kicker">Project Author</span>
+            <div class="author-profile">
+              <div class="author-avatar" aria-hidden="true">NR</div>
+              <div>
+                <h2 class="author-name">Nafij Rahaman</h2>
+                <p class="author-role">Creator &amp; Lead Embedded Systems Engineer</p>
+              </div>
+            </div>
+
+            <p class="author-bio">
+              Designer and developer of <strong>EspZero</strong>—focused on practical IoT hardware architecture, fail-safe embedded firmware, and clean, responsive smart-home interfaces.
+            </p>
+
+            <dl class="author-details">
+              <div>
+                <dt>Project</dt>
+                <dd>EspZero Smart Home</dd>
+              </div>
+              <div>
+                <dt>Current Version</dt>
+                <dd class="mono-meta">v1.0 Production</dd>
+              </div>
+              <div>
+                <dt>Platform</dt>
+                <dd>ESP8266 &amp; Android</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name">EspZero</span>
+        <span class="footer-sep" aria-hidden="true">&middot;</span>
+        <span>Created by <strong>Nafij Rahaman</strong></span>
+      </div>
+      <div class="footer-links">
+        <a href="esp8266_smart_home.ino.bin" download="esp8266_smart_home.ino.bin" class="download-trigger" data-file-label="Firmware Binary (esp8266_smart_home.ino.bin)">Firmware (.bin)</a>
+        <a href="EspZero-latest.apk" download="EspZero-latest.apk" class="download-trigger" data-file-label="Android Companion App (EspZero-latest.apk)">Android App (.apk)</a>
+        <a href="#how-it-works">Setup Guide</a>
+        <a href="#about">Author</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Instant Download Toast -->
+  <div class="toast" id="download-toast" role="status" aria-live="polite" hidden>
+    <span class="toast-icon" aria-hidden="true">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="20 6 9 17 4 12"/>
+      </svg>
+    </span>
+    <span id="toast-message">Starting download...</span>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
